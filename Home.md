@@ -4,4 +4,4 @@ Resultado Clasificado: [resultado.csv](https://github.com/NICOMB22/Etapa2BI/file
 <br>
 Video: Padlet
 <br>
-Documento: [Entrega Etapa 2 BI (1).pdf](https://github.com/NICOMB22/Etapa2BI/files/13199844/Entrega.Etapa.2.BI.1.pdf)
+Documento: [Entrega Etapa 2 BI (2).pdf](https://github.com/NICOMB22/Etapa2BI/files/13199895/Entrega.Etapa.2.BI.2.pdf)
